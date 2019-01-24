@@ -3,6 +3,7 @@ A spreadsheet containing detailed information on all of the experiment results i
 This page will describe the contents of all the tabs in the experiment results spreadsheet.
 
 First, some terminology that is used in the spreadsheet:
+
 |S| - the size of the dataset (number of trajectories)
 
 CCT - the Cluster Centre Tree.  This is our proposed data structure.
