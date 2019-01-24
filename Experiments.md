@@ -12,7 +12,7 @@ CFD - continuous Frechet distance
 
 FDP = Frechet decision procedure
 
-p = number of node visits
+p = number of CCT node visits
 
 S2 = number of reduced candidate trajectories
 
@@ -26,7 +26,7 @@ The column "CCT3 Tree Depth" shows results for an experiment that is not in the 
 
 **NN**
 
-This tab contains six NN experiments, with results for the 16 real-world datasets.
+This tab contains six NN experiment results, with results for the 16 real-world datasets.
 
 The first experiment shows NN Query results for the additive epsilon error.  This experiment was not mentioned in the paper.  We tried to choose "reasonable" error values based on getting familiar with the distance measure of the dataset, i.e. not too big or small for the respective datasets, such that it would compare somewhat to a 0.5 multiplicative error.
 
@@ -63,7 +63,7 @@ Initial results show that tree depth and CCT node visits increase as the number 
 
 **kNN**
 
-This tab contains five kNN experiments, with results for the 16 real-world datasets.
+This tab contains five kNN experiment results, for the 16 real-world datasets.
 
 The first experiment shows kNN Query results for the additive epsilon error.  This experiment was not mentioned in the paper. We choose the same additive epsilon error values as the NN tab.
 
@@ -77,7 +77,7 @@ The fifth experiment varies k for the Football dataset.
 
 **RNN**
 
-This tab contains three RNN experiments, with results for the 16 real-world datasets.
+This tab contains three RNN experiment results, for the 16 real-world datasets.
 
 The first experiment shows RNN Query results for the multiplicative epsilon error, and a "reasonable" tau distance (range distance from query trajectory).
 
@@ -91,8 +91,28 @@ This tab shows results for an experiment that shows the impact of increasing dat
 
 **Vary epsilon**
 
-This tab contains two experiments showing the impact of varying the epsilon error on NN queries using the Yangtze Vessel dataset. We chose this dataset since it has the largest average number of Frechet computations and so has the largest impact as epsilon is varied.
+This tab contains two experiment results showing the impact of varying the epsilon error on NN queries using the Yangtze Vessel dataset. We chose this dataset since it has the largest average number of Frechet computations and so has the largest impact as epsilon is varied.
 
 The first experiment uses the additive epsilon error, and was not mentioned in the paper.
 
 The second experiment uses the multiplicative epsilon error.
+
+**Brute Force**
+
+This tab contains results for an experiment that compares an naive brute-force NN query algorithm to our NN algorithm contribution.  The brute-force algorithm simply computes the continuous Frechet distance between the query trajectory and each trajectory in the dataset.  
+
+Bounds Analysis 1
+
+This tab contains results from an experiment that measures the effectiveness of the Frechet upper and lower bounds.  The experiment locates the Exact NN trajectory for each query, and then it determines the upper/lower bound distances and ranks the bounds.
+
+The paper provides an overall summary of the ranking results, however the experiment contains more detailed information on each real-world dataset including a comparison of the bound distances to the exact Frechet distance.  Detailed information is also provided on the effectiveness of bounding box rotations, and padding.
+
+Column Terminology: 
+
+* SE - Start/End Vertex
+* BB - Bounding Box
+* SSE - Simplified Single Edge
+* ADF - Approximate Discrete Frechet
+* NF - Negative Filter
+
+
