@@ -43,3 +43,8 @@ The sixth experiment shows NN Query results for an experiment that was not menti
 **NN no simpl**
 
 This tab contains results for NN queries on six real-world datasets where the trajectories were not simplified.  The "Build Data Str" tab shows the average number of simplified and non-simplified vertices for each dataset.  Note that it takes considerably more time to build the data structures and run the NN queries for this experiment compared to the simplified trajectory datasets, since there are many more average trajectory vertices, and hence longer quadratic Frechet computations.
+
+**NNCrossQuery**
+This tab contains results for NN cross-queries on four real-world datasets where the queries were created by uniformly randomly sampling without replacement 1000 trajectories from each dataset (and then removing those trajectories from each dataset).  Note that the dataset sizes are each 1000 smaller than the original datasets.
+
+
