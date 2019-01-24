@@ -39,3 +39,7 @@ The forth experiment shows NN Query results for an experiment that was not menti
 The fifth experiment shows NN Query results for and exact query, i.e. epsilon = 0.
 
 The sixth experiment shows NN Query results for an experiment that was not mentioned in the paper. In this experiment we perform a NN search using zero quadratic Frechet computations.  We achieve this by not requiring an epsilon as part of the query input, and selecting the "best" trajectory that is in the reduced candidate trajectory set.  The best is defined as the trajectory with the smallest error.  The results were quite good, with the worst (Yangtze Vessel) having an average multiplicative error of 0.5 which is reasonably small.  This type of approach may be useful for trajectories that have very large numbers of vertices, since even one quadratic Frechet computation during query time may take a long time to complete.
+
+**NN no simpl**
+
+This tab contains results for NN queries on six real-world datasets where the trajectories were not simplified.  The "Build Data Str" tab shows the average number of simplified and non-simplified vertices for each dataset.  Note that it takes considerably more time to build the data structures and run the NN queries for this experiment compared to the simplified trajectory datasets, since there are many more average trajectory vertices, and hence longer quadratic Frechet computations.
