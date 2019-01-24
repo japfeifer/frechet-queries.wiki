@@ -101,7 +101,7 @@ The second experiment uses the multiplicative epsilon error.
 
 This tab contains results for an experiment that compares an naive brute-force NN query algorithm to our NN algorithm contribution.  The brute-force algorithm simply computes the continuous Frechet distance between the query trajectory and each trajectory in the dataset.  
 
-Bounds Analysis 1
+**Bounds Analysis 1**
 
 This tab contains results from an experiment that measures the effectiveness of the Frechet upper and lower bounds.  The experiment locates the Exact NN trajectory for each query, and then it determines the upper/lower bound distances and ranks the bounds.
 
@@ -115,4 +115,18 @@ Column Terminology:
 * ADF - Approximate Discrete Frechet
 * NF - Negative Filter
 
+**Bounds Analysis 2**
 
+This tab contains results from an experiment that measures the effectiveness of NN queries with and without the SSE lower bound. This experiment was not mentioned in the paper. The experiment simply comments out the SSE logic, and the number of Frechet distance and decision procedure computations are captured for NN queries. These results are compared to the standard logic that uses the SSE lower bound.  Basically, results show that the SSE bound is better than other lower bounds when the trajectories "zig-zag" back and forth.  Other lower bounds may not capture the distance as well in this specific scenario.
+
+**ExactVsApproxNN**
+
+This tab contains results from an experiment that compares what percent of the time an exact NN query trajectory matches an approximate NN query trajectory.  The additive error results were not mentioned in the paper.  As expected, as the error increases, the percent of matches decreases.  Datasets such as the Yangtze Vessel have lower match percentages, and datasets such as Taxi have higher match percentages.  This is due to high clustering for the former, and lower clustering for the latter.
+
+**CompAddError**
+
+This tab shows that the additive error values chosen for each real-world dataset are "reasonable".  These results were not mentioned in the paper.  
+
+The "Avg Reach Distance" column shows that the additive error is typically a small percent of the reach of a trajectory (all are less than 6%).  This shows that the error is relatively small.
+
+The "Avg exact NN distance" column shows the exact NN distance, and then compares the additive error to the average exact distance.  The additive error is always less than the average exact distance, which shows that the error is relatively small.
