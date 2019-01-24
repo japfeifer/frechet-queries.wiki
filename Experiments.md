@@ -28,10 +28,14 @@ The column "CCT3 Tree Depth" shows results for an experiment that is not in the 
 
 This tab contains six NN experiments, with results for the 16 real-world datasets.
 
-The first experiment shows NN Query results for the additive epsilon error.  We tried to choose "reasonable" error values based on getting familiar with the distance measure of the dataset, i.e. not too big or small for the respective datasets, such that it would compare somewhat to a 0.5 multiplicative error.
+The first experiment shows NN Query results for the additive epsilon error.  This experiment was not mentioned in the paper.  We tried to choose "reasonable" error values based on getting familiar with the distance measure of the dataset, i.e. not too big or small for the respective datasets, such that it would compare somewhat to a 0.5 multiplicative error.
 
 The second experiment shows NN query results for the CCT3 data structure that was built using no quadratic Frechet computations.  This experiment was not mentioned in the paper.  In some cases there are more than double the number of node visits, and in other cases the number of node visits increases only a small amount.  It should be noted that node visits tend to make up a smaller amount of computational time compared with potential quadratic Frechet computations, especially when the trajectories have larger numbers of vertices.
 
 The third experiment shows NN Query results for the multiplicative epsilon error.
 
 The forth experiment shows NN Query results for an experiment that was not mentioned in the paper.  In this experiment we queried for trajectories that had an error up to 3% of the "reach" of the query.  The reach is the distance from the first vertex to the furthest vertex.  This experiment may not add value from a computer science perspective, but it may have practical applications and be useful from an end-user standpoint.
+
+The fifth experiment shows NN Query results for and exact query, i.e. epsilon = 0.
+
+The sixth experiment shows NN Query results for an experiment that was not mentioned in the paper. In this experiment we perform a NN search using zero quadratic Frechet computations.  We achieve this by not requiring an epsilon as part of the query input, and selecting the "best" trajectory that is in the reduced candidate trajectory set.  The best is defined as the trajectory with the smallest error.  The results were quite good, with the worst (Yangtze Vessel) having an average multiplicative error of 0.5 which is reasonably small.  This type of approach may be useful for trajectories that have very large numbers of vertices, since even one quadratic Frechet computation during query time may take a long time to complete.
