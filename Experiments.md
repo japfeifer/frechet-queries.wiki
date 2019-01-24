@@ -69,8 +69,19 @@ The first experiment shows kNN Query results for the additive epsilon error.  Th
 
 The second experiment shows kNN Query results for the multiplicative epsilon error.
 
-The third experiment is a place-holder to run kNN queries on the CCT3 data structure that was built using no quadratic Frechet computations. This experiment was not mentioned in the paper and will be completed at a later date.
+The third experiment is a place-holder to run kNN queries on the CCT3 data structure that was built using no quadratic Frechet computations. This experiment was not mentioned in the paper and will be completed at a later date (the code has been written).
 
 The forth experiment varies k for the Hurdat2 Atlantic Hurricane dataset.
 
 The fifth experiment varies k for the Football dataset.
+
+**RNN**
+
+This tab contains three RNN experiments, with results for the 16 real-world datasets.
+
+The first experiment shows RNN Query results for the multiplicative epsilon error, and a "reasonable" tau distance (range distance from query trajectory).
+
+The second experiment is a place-holder to run RNN queries on the CCT3 data structure that was built using no quadratic Frechet computations. This experiment was not mentioned in the paper and will be completed at a later date (the code has been written).
+
+The third experiment varies the tau distance for the Hurdat2 Atlantic Hurricane dataset.
+
