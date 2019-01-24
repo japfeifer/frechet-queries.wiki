@@ -5,7 +5,7 @@ This repository contains code, experiment results, and other information related
 I focus on problems in the field of Computational Movement Analysis, which is a sub-field of Computational Geometry. In a nutshell, we present a data structure and algorithms that can answer approximate proximity queries on trajectory datasets under a distance measure called the Frechet distance.  The paper contains some computer science theory, and a relatively large experimentation section.  
 
 Experimentation was done using Matlab R2017a.  I chose to use Matlab for a few reasons:
-* It is easy to fairly quickly mock-up ideas and test various data structures and algorithms.
+* It is fairly easy to quickly mock-up ideas and test various data structures and algorithms.
 * I was able to easily import a bunch of different trajectory data sources.
 * There was already a code implementation of the continuous Frechet distance that I could use and modify easily.
 * It was pretty simple to create lots of visual graphs which comes in handy when putting together presentation slides or when trying to see how the data looks.
