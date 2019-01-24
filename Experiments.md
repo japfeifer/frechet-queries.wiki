@@ -47,4 +47,16 @@ This tab contains results for NN queries on six real-world datasets where the tr
 **NNCrossQuery**
 This tab contains results for NN cross-queries on four real-world datasets where the queries were created by uniformly randomly sampling without replacement 1000 trajectories from each dataset (and then removing those trajectories from each dataset).  Note that the dataset sizes are each 1000 smaller than the original datasets.
 
+**NNSyntheticData**
 
+This tab contains results for exact NN queries on synthetically generated trajectory datasets. It describes how each of the synthetic datasets are generated, i.e. what their attributes are.
+
+This tab also contains a place-holder for a new experiment that will be run (and is not in the paper).  In this experiment we will perform a NN search using zero quadratic Frechet computations (the same as the sixth experiment in the NN tab).
+
+NN Insert
+
+This tab contains partial results for a new experiment (and is not in the paper).  In this experiment we look at the impact of inserting new trajectories into a dataset.  We are developing an insertion algorithm that inserts trajectories into the CCT.  Essentially the algorithm takes a new trajectory and searches the CCT for its nearest-neighbor in the CCT, and then determines what parent node it should belong to.  The goals of the insertion algorithm are to minimize the average depth of the tree and average cluster radius.
+
+The experiment works as follows, using the Yangte Vessel dataset as an example.  Column "number insert" shows how many trajectories to insert.  If "number insert" = 0, then that is just the original dataset with no inserts.  When "number insert" = 50, then uniformly randomly select without replacement 50 trajectories from the Yangte Vessel dataset (and remove those 50 trajectories from the dataset).  Then use the insertion algorithm to insert each of the 50 trajectories into the dataset.  Now, the Yangte Vessel "inserted" dataset will have the same trajectories as the "original" dataset, but 50 of them were inserted.  The table shows the number of CCT node visits for an exact NN query as well as tree depth information.
+
+Initial results show that tree depth and CCT node visits increase as the number of inserts increase.  However these measures tend to be somewhat reasonable.  For example, with the original Taxi dataset there are 2.4% NN node visits per query, and with a Taxi dataset where 10,000 trajectories were inserted, this only increases slightly to 2.9% NN node visits.
