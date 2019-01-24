@@ -85,3 +85,14 @@ The second experiment is a place-holder to run RNN queries on the CCT3 data stru
 
 The third experiment varies the tau distance for the Hurdat2 Atlantic Hurricane dataset.
 
+**Taxi - scaling**
+
+This tab shows results for an experiment that shows the impact of increasing dataset sizes on CCT construction and queries.
+
+**Vary epsilon**
+
+This tab contains two experiments showing the impact of varying the epsilon error on NN queries using the Yangtze Vessel dataset. We chose this dataset since it has the largest average number of Frechet computations and so has the largest impact as epsilon is varied.
+
+The first experiment uses the additive epsilon error, and was not mentioned in the paper.
+
+The second experiment uses the multiplicative epsilon error.
