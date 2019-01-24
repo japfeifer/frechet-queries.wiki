@@ -18,13 +18,20 @@ S2 = number of reduced candidate trajectories
 
 Now, here is a description of the contents of each of the experiment results tabs:
 
-Build Data Str
+**Build Data Str**
+
 This tab contains results for constructing the CCT for all 16 real-world datasets.  Column "CCT Algo 1" shows results for the primary algorithm proposed in the paper.  Column "CCT Algo 2" shows results for a different construction algorithm that did not perform quite as well (and is mentioned in a "Remarks" section in the paper).
 
-The column "CCT3 Tree Depth" shows results for an experiment that is not in the paper.  We have designed an algorithm that can construct a CCT with ZERO quadratic Frechet computations.  It uses Frechet upper bounds to construct the CCT, and the construction algorithm can have a dramatically faster runtime compared to the algorithm that performs quadratic Frechet computations.  The tradeoff is that the CCT clusters can have a larger radius and hence queries may perform more node visits and hence be slower. 
+The column "CCT3 Tree Depth" shows results for an experiment that is not in the paper.  We have designed an algorithm that can construct a CCT with ZERO quadratic Frechet computations.  It uses Frechet upper bounds to construct the CCT, and the construction algorithm can have a dramatically faster runtime compared to the algorithm that performs quadratic Frechet computations.  The tradeoff is that the CCT clusters can have a larger radius and hence queries may perform more node visits and thus be slower. 
 
-NN
-This tab contains five NN experiments, each of them with results for the 16 real-world datasets.
+**NN**
 
-The first experiment shows results for the additive epsilon error.  We tried to choose "reasonable" error values based on getting familiar with the distance measure of the dataset, i.e. not too big or small for the respective datasets, such that it would compare somewhat to a 0.5 multiplicative error.
+This tab contains six NN experiments, with results for the 16 real-world datasets.
 
+The first experiment shows NN Query results for the additive epsilon error.  We tried to choose "reasonable" error values based on getting familiar with the distance measure of the dataset, i.e. not too big or small for the respective datasets, such that it would compare somewhat to a 0.5 multiplicative error.
+
+The second experiment shows NN query results for the CCT3 data structure that was built using no quadratic Frechet computations.  This experiment was not mentioned in the paper.  In some cases there are more than double the number of node visits, and in other cases the number of node visits increases only a small amount.  It should be noted that node visits tend to make up a smaller amount of computational time compared with potential quadratic Frechet computations, especially when the trajectories have larger numbers of vertices.
+
+The third experiment shows NN Query results for the multiplicative epsilon error.
+
+The forth experiment shows NN Query results for an experiment that was not mentioned in the paper.  In this experiment we queried for trajectories that had an error up to 3% of the "reach" of the query.  The reach is the distance from the first vertex to the furthest vertex.  This experiment may not add value from a computer science perspective, but it may have practical applications and be useful from an end-user standpoint.
