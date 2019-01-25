@@ -1,6 +1,6 @@
-A spreadsheet containing detailed information on all of the experiment results is located in the ??? folder in the Code Repository.  There is also a spreadsheet in the same folder that contains detailed instructions on how to run the experiments in Matlab.
+A spreadsheet titled "Frechet Query Experiment Results" contains detailed information on all of the experiment results, and is located in the "Project Notes" folder in the Code Repository.  There is also a spreadsheet in the same folder that contains detailed instructions on how to run the experiments in Matlab, titled "Frechet Query Experiment Instructions".
 
-This page will describe the contents of all the tabs in the experiment results spreadsheet.
+This page will describe the contents of all the tabs in the Frechet experiment results spreadsheet.
 
 First, some terminology that is used in the spreadsheet:
 
