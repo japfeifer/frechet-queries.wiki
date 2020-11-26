@@ -96,7 +96,7 @@ The classification accuracy experiments below already have the various feature t
 
 ## Our method vs. ST-GCN accuracy results on KinTrans data set
 
-The script files below run the various experiments for our accuracy experiments on the KinTrans data set.
+The script files below run our various accuracy experiments on the KinTrans data set.
 
 ![](https://github.com/japfeifer/frechet-queries/blob/master/Images/Ours_vs_STGCN_KinTrans.png)
 
@@ -104,13 +104,21 @@ To run the ST-GCN experiments we installed their software, exported the KinTrans
 
 ## Our method vs. Kinetics-LSTM accuracy results on LM data set
 
-The script files below run the various experiments for our accuracy experiments on the LM data set.
+The script files below run our various accuracy experiments on the LM data set.
 
 ![](https://github.com/japfeifer/frechet-queries/blob/master/Images/LM_scripts.png)
 
 ## Our method vs. others on human action data sets
 
+The script files below run our various accuracy experiments on three human action data sets.
+
+![](https://github.com/japfeifer/frechet-queries/blob/master/Images/human_action_scripts.png)
+
 ## Query latency on KinTrans data set
+
+The script files below run our various query latency experiments on the KinTrans data set.
+
+![](https://github.com/japfeifer/frechet-queries/blob/master/Images/query_latency.png)
 
 ## Classifier Interpretability on NN-s
 
