@@ -1,6 +1,6 @@
 # Paper
 
-The associated paper for this project can be found here. Note that this paper is currently in the peer-review process and has not yet been published. Below is a short description of the problem space and contribution. The rest of this page describes details on how to download data sets and run experiments.
+The associated paper for this project can be found [here](https://github.com/japfeifer/frechet-queries/blob/master/Images/Main%20Paper%20-%20SL%20Recog%20From%20Traj%20Data.pdf). Note that this paper is currently in the peer-review process and has not yet been published. Below is a short description of the problem space and contribution. The rest of this page describes details on how to download data sets and run experiments.
 
 ## Problem Statement
 Recent advances in tracking sensors and pose estimation software enable smart systems to use trajectories of skeleton joint locations for supervised learning.
@@ -98,11 +98,15 @@ The classification accuracy experiments below already have the various feature t
 
 The script files below run the various experiments for our accuracy experiments on the KinTrans data set.
 
-![test table](https://github.com/japfeifer/frechet-queries/blob/master/Images/Ours_vs_STGCN_KinTrans.png)
+![](https://github.com/japfeifer/frechet-queries/blob/master/Images/Ours_vs_STGCN_KinTrans.png)
 
 To run the ST-GCN experiments we installed their software, exported the KinTrans data from our Matlab environment into ST-GCN, and ran their training and testing code.  For details click here.
 
 ## Our method vs. Kinetics-LSTM accuracy results on LM data set
+
+The script files below run the various experiments for our accuracy experiments on the LM data set.
+
+![](https://github.com/japfeifer/frechet-queries/blob/master/Images/LM_scripts.png)
 
 ## Our method vs. others on human action data sets
 
