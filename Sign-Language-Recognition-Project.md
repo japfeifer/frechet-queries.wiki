@@ -19,8 +19,8 @@ Data sets are processed and loaded into Matlab.  The associated Matlab files for
 If you with to process original source data files, run the following Matlab code which loads the source data into a Matlab cell variable called `CompMoveData`:
 * KinTrans
 * LM - run `ImportLMData.m` (you can save the interim results with command `save('CompMoveData','LMData.mat')` but this step is not required). Next, cut each sequence into segments by running `LMCutSeq.m` and then save the results with commands `CompMoveData = CompMoveData2;` and `save('CompMoveData','LMSubSeqData.mat')`.
-* NTU60 - run ImportNTURGBD2.m (simplifies trajectories) and then save the results with command `save('CompMoveData','NTURGBD60NoSimpSingleSubjectData.mat')`.
-* UCF
-* MHAD
+* NTU60 - run `ImportNTURGBD2.m` and then save the results with command `save('CompMoveData','NTURGBD60NoSimpSingleSubjectData.mat')`.
+* UCF - run `ImportUCFData.m` and then then save the results with command `save('CompMoveData','UCFData.mat')`.
+* MHAD - run `ImportMHAD.m` and then then save the results with command `save('CompMoveData','MHADData.mat')`.
 
-All data files generated above should be placed in the "MatlabData" folder.
+All `*.mat` data files generated above should be placed in the "MatlabData" folder.
