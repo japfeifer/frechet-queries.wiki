@@ -90,7 +90,15 @@ Files `AnimationExample1.m` to `AnimationExample6.m` show examples of how to ani
 
 ## Template Mining
 
+The set of scripts for running the template mining experiments have the following file name format: `ProcessHM<dataset>_Opt_*.m` where `<dataset>` is one of `KinTrans LM NTURGBD60 UCF MHAD`. For example, to generate a feature template for the KinTrans data set, NN-s, and 2 trainers per class you run `ProcessHMKinTrans_Opt_Sing_Traj_NN_2.m`.
+
+The classification accuracy experiments below already have the various feature template results contained in the scripts. For each accuracy experiment below, the accompanying template mining experiment is listed in case you want to verify the template that is generated.
+
 ## Our method vs. ST-GCN accuracy results on KinTrans data set
+
+
+
+To run the ST-GCN experiments we installed their software, exported the KinTrans data from our Matlab environment into ST-GCN, and ran their training and testing code.  For details click here.
 
 ## Our method vs. Kinetics-LSTM accuracy results on LM data set
 
