@@ -96,7 +96,9 @@ The classification accuracy experiments below already have the various feature t
 
 ## Our method vs. ST-GCN accuracy results on KinTrans data set
 
+The script files below run the various experiments for our accuracy experiments on the KinTrans data set.
 
+![test table](https://github.com/japfeifer/frechet-queries/blob/master/Images/Ours_vs_STGCN_KinTrans.png)
 
 To run the ST-GCN experiments we installed their software, exported the KinTrans data from our Matlab environment into ST-GCN, and ran their training and testing code.  For details click here.
 
