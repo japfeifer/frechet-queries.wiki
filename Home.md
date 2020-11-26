@@ -9,16 +9,16 @@ Experiments are written in Matlab code, and run on Matlab version R2020b. Effort
 
 The specific Matlab version and required toolboxes are as follows:
 
-MATLAB                                                Version 9.9         (R2020b)
-Simulink                                              Version 10.2        (R2020b)
-Deep Learning Toolbox                                 Version 14.1        (R2020b)
-MATLAB Coder                                          Version 5.1         (R2020b)
-MATLAB Compiler                                       Version 8.1         (R2020b)
-MATLAB Compiler SDK                                   Version 6.9         (R2020b)
-Parallel Computing Toolbox                            Version 7.3         (R2020b)
-Signal Processing Toolbox                             Version 8.5         (R2020b)
-Statistics and Machine Learning Toolbox               Version 12.0        (R2020b)
-Symbolic Math Toolbox                                 Version 8.6         (R2020b)
+* MATLAB                                                Version 9.9         (R2020b)
+* Simulink                                              Version 10.2        (R2020b)
+* Deep Learning Toolbox                                 Version 14.1        (R2020b)
+* MATLAB Coder                                          Version 5.1         (R2020b)
+* MATLAB Compiler                                       Version 8.1         (R2020b)
+* MATLAB Compiler SDK                                   Version 6.9         (R2020b)
+* Parallel Computing Toolbox                            Version 7.3         (R2020b)
+* Signal Processing Toolbox                             Version 8.5         (R2020b)
+* Statistics and Machine Learning Toolbox               Version 12.0        (R2020b)
+* Symbolic Math Toolbox                                 Version 8.6         (R2020b)
 
 
 
