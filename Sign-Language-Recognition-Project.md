@@ -1,3 +1,7 @@
+# Paper
+
+The associated paper for this project can be found here. Note that this paper is currently in the peer-review process and has not yet been published.
+
 # Data Sets
 
 Experiment data sets consist of original source files and processed files in Matlab file format. You can just download the Matlab data files to run the experiments, or generate the Matlab data files by downloading the original source files and then running Matlab code that loads in the data sets and processes them into a Matlab file format.
@@ -17,10 +21,10 @@ Data sets are processed and loaded into Matlab.  The associated Matlab files for
 * Human action data set MHAD files are [here](https://cloudstor.aarnet.edu.au/plus/s/X3T0w8XOVBAbkJ0), and [here](https://cloudstor.aarnet.edu.au/plus/s/U0GlIqecXgLDIDs).
 
 If you with to process original source data files, run the following Matlab code which loads the source data into a Matlab cell variable called `CompMoveData`:
-* KinTrans
-* LM - run `ImportLMData.m` (you can save the interim results with command `save('CompMoveData','LMData.mat')` but this step is not required). Next, cut each sequence into segments by running `LMCutSeq.m` and then save the results with commands `CompMoveData = CompMoveData2;` and `save('CompMoveData','LMSubSeqData.mat')`.
-* NTU60 - run `ImportNTURGBD2.m` and then save the results with command `save('CompMoveData','NTURGBD60NoSimpSingleSubjectData.mat')`.
-* UCF - run `ImportUCFData.m` and then then save the results with command `save('CompMoveData','UCFData.mat')`.
-* MHAD - run `ImportMHAD.m` and then then save the results with command `save('CompMoveData','MHADData.mat')`.
+* KinTrans - There are three xml files to import. The first step creates a Matlab data file for each XML file, and the second step loads in all three Matlab data files, determines all unique sequences, and saves the "full" set of unique sequences. run `ImportKinTransData.m` three times, each time uncommenting the specific `fileName` to load in (Health.xml, Airport.xml, or Bank.xml). For each xml load, save results with command `save('CompMoveData','KintransHealthData.mat')`, `save('CompMoveData','KintransAirportData.mat')`, or `save('CompMoveData','KintransBankData.mat')`, respectively. Next, run `KinTransCombineDatasets.m` and then then save the results with command `save('KinTransAllData.mat','CompMoveData')`.
+* LM - run `ImportLMData.m` (you can save the interim results with command `save('LMData.mat','CompMoveData')` but this step is not required). Next, cut each sequence into segments by running `LMCutSeq.m` and then save the results with commands `CompMoveData = CompMoveData2;` and `save('LMSubSeqData.mat','CompMoveData')`.
+* NTU60 - run `ImportNTURGBD2.m` and then save the results with command `save('NTURGBD60NoSimpSingleSubjectData.mat','CompMoveData')`.
+* UCF - run `ImportUCFData.m` and then then save the results with command `save('UCFData.mat','CompMoveData')`.
+* MHAD - run `ImportMHAD.m` and then then save the results with command `save('MHADData.mat','CompMoveData')`.
 
 All `*.mat` data files generated above should be placed in the "MatlabData" folder.
