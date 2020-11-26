@@ -59,6 +59,33 @@ To create a visual graph on how a particular LM sequence is 'cut' into sub-seque
 
 ## Sequence animation
 
+Simple animation graphs are provided to help visualize a given sequence. The data set must first be loaded.
+
+### KinTrans
+
+* `KinTransAnimation.m` - animation for a single sequence. You can set the `seqID` variable.
+* `KinTransAnimation3.m` - animation for an accuracy experiment. You can set the `queryResultID` variable.
+* `KinTransAnimationFigure.m` - animation used for a figure in the paper. You can set the `seqID` variable, and also change the `seq` variable to the frames you want to visualize.
+
+### LM
+* `LMAnimation.m` - animation for a single sequence. You can set the `seqID` variable.
+* `LMAnimationFigure.m` - animation used for a figure in the paper. You can set the `seqID` variable, and also change the `seq` variable to the frames you want to visualize.
+
+### NTU60
+* `NTURGBDAnimation.m` - animation for a single sequence. You can set the `seqID` variable.
+* `NTUAnimationFigure.m` - animation used for a figure in the paper. You can set the `seqID` variable, and also change the `seq` variable to the frames you want to visualize.
+
+### UCF
+* `UCFAnimation.m` - animation for a single sequence. You can set the `seqID` variable.
+
+### MHAD
+* `MHADAnimation.m` - animation for a single sequence. You can set the `seqID` variable.
+* `MHADAnimationReduced.m` - animation for a single sequence, with a reduced number of joints. You can set the `seqID` variable.
+
+### General Animation Examples
+
+Files `AnimationExample1.m` to `AnimationExample6.m` show examples of how to animate graphs in Matlab.
+
 ## Template Mining
 
 ## Our method vs. ST-GCN accuracy results on KinTrans data set
