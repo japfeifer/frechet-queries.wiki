@@ -1,6 +1,4 @@
-Sign Language Recognition Project
-
-Data Sets
+# Data Sets
 
 Data sets consist of original source files, and processed files in Matlab file format. You can just download the Matlab data files to run the experiments, or download the original source files and then run Matlab code that loads in the data sets and processes them into a Matlab file format.
 
