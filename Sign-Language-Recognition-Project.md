@@ -18,11 +18,12 @@ To the best of our knowledge, we are the first to apply spatio-temporal trajecto
 
 # Data Sets
 
-Experiment data sets consist of original source files and processed files in Matlab file format. You can just download the Matlab data files to run the experiments, or generate the Matlab data files by downloading the original source files and then running Matlab code that loads in the data sets and processes them into a Matlab file format.
+Experiments are run on five diverse data sets.
+Experiment data sets consist of original source files and processed files in Matlab file format. You can just download the Matlab data files to run the experiments, or if you chose to, you can generate the Matlab data files by downloading the original source files and then running Matlab code that loads in the data sets and processes them into a Matlab file format.
 
 To obtain the American sign language **KinTrans** data set, you must first contact and obtain permission from [linedanceAI](https://www.linedanceai.com/).  Once permission has been granted please contact me at johnapfeifer@yahoo.com and I will provide the original XML source data files and Matlab data files.
 
-The data set original source files can be downloaded below (files should be places in the "SourceData" folder):
+The other four data set original source files can be downloaded below (files should be places in the "SourceData" folder):
 * American sign language data set [LM](https://cloudstor.aarnet.edu.au/plus/s/0U0Cl6T2Q7CK7oo) (click [here](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0228869) for associated paper)
 * Human action data set [NTU-RGB+D-60](https://cloudstor.aarnet.edu.au/plus/s/TMkM1PGMwF2DkEv) (click [here](https://openaccess.thecvf.com/content_cvpr_2016/html/Shahroudy_NTU_RGBD_A_CVPR_2016_paper.html) for associated paper)
 * Human action data set [UCF](https://cloudstor.aarnet.edu.au/plus/s/BjzAl2zN3TuwHVS) (click [here](https://link.springer.com/article/10.1007%2Fs11263-012-0550-7) for associated paper)
