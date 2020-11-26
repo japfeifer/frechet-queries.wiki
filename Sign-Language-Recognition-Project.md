@@ -28,3 +28,34 @@ If you with to process original source data files, then run the following Matlab
 * MHAD - run `ImportMHAD.m` and then then save the results with command `save('MHADData.mat','CompMoveData')`.
 
 All `*.mat` data files generated above should be placed in the "MatlabData" folder.
+
+# Experiments
+
+## Data set statistics
+
+## LM sequence 'cutting' diagram
+
+## Sequence animation
+
+## Template Mining
+
+## Our method vs. ST-GCN accuracy results on KinTrans data set
+
+## Our method vs. Kinetics-LSTM accuracy results on LM data set
+
+## Our method vs. others on human action data sets
+
+## Query latency on KinTrans data set
+
+## Classifier Interpretability on NN-s
+
+## Classifier Interpretability on DM-m
+
+## Feature template speedup
+
+## DM query time scalability
+
+## Sign language hip movement
+
+
+
