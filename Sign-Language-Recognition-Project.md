@@ -16,9 +16,11 @@ Data sets are processed and loaded into Matlab.  The associated Matlab files for
 * Human action data set UCF files are [here](https://cloudstor.aarnet.edu.au/plus/s/CEpjfhjrJpxMatV) and [here](https://cloudstor.aarnet.edu.au/plus/s/x1pUTe7wPAFEkCo).
 * Human action data set MHAD files are [here](https://cloudstor.aarnet.edu.au/plus/s/X3T0w8XOVBAbkJ0), and [here](https://cloudstor.aarnet.edu.au/plus/s/U0GlIqecXgLDIDs).
 
-If you with to process original source data files, run the following Matlab code:
+If you with to process original source data files, run the following Matlab code which loads the source data into a Matlab cell variable called `CompMoveData`:
 * KinTrans
-* LM
-* NTU60 - ImportNTURGBD.m (does not simplify trajectories), ImportNTURGBD2.m (simplifies trajectories), ImportNTURGBD3.m (does not simplify trajectories an also include right/left hand confidence factors).
+* LM - run `ImportLMData.m` (you can save the interim results with command `save('CompMoveData','LMData.mat')` but this step is not required). Next, cut each sequence into segments by running `LMCutSeq.m` and then save the results with commands `CompMoveData = CompMoveData2;` and `save('CompMoveData','LMSubSeqData.mat')`.
+* NTU60 - run ImportNTURGBD2.m (simplifies trajectories) and then save the results with command `save('CompMoveData','NTURGBD60NoSimpSingleSubjectData.mat')`.
 * UCF
 * MHAD
+
+All data files generated above should be placed in the "MatlabData" folder.
