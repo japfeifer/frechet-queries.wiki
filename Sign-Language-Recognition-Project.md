@@ -47,7 +47,15 @@ All `*.mat` data files generated above should be placed in the "MatlabData" fold
 
 ## Data set statistics
 
+Information on a data set can be obtained by running `CompMoveDataStats.m`. Ensure that the data has been loaded prior to running this, i.e. load in the `CompMoveData` cell variable (You can see which data files are loaded by looking at `LoadModelDataset.m`).
+
+## Confusion Matrix
+
+After an accuracy experiment has been run, you can view the resulting confusion matrix by running `CompMoveAnalyzeResults.m`.
+
 ## LM sequence 'cutting' diagram
+
+To create a visual graph on how a particular LM sequence is 'cut' into sub-sequences, first load the uncut LM data (`LMData.mat`) and then run `LMCutSeqGraph.m` (you can change the `seqID` variable to see how various sequences are segmented into smaller sub-sequences).
 
 ## Sequence animation
 
