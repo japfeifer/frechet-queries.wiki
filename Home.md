@@ -1,8 +1,25 @@
-Please click on the following wiki page links to obtain detailed information on each of the projects:
+The following wiki pages contain detailed information on each of the projects:
 1) [Trajectory Proximity Queries](https://github.com/japfeifer/frechet-queries/wiki/Trajectory-Proximity-Queries)
 2) [Sign Language Recognition](https://github.com/japfeifer/frechet-queries/wiki/Sign-Language-Recognition)
 3) [Sub-trajectory Proximity Queries](https://github.com/japfeifer/frechet-queries/wiki/Sub-trajectory-Proximity-Queries)
 
-Experiments are written in Matlab code, and run on Matlab version R2020b. Effort was taken to ensure the correctness of the code. However, due to limited time constraints, less work was done on ensuring modular code or optimally fast code using various Matlb 'tricks'.
+All data sets (original source and Matlab imported versions) are stored on cloudstor which securely stores, shares and synchronizes files. Links to the data sets for each of the projects above are provided in the wiki pages.  The exception is the KinTrans data set. To obtain this data set you must first contact [linedanceAI](https://www.linedanceai.com/) to obtain permission.
 
-All data sets (original source and Matlab imported versions) are stored on cloudstor which securely stores, shares and synchronizes files. Links to the data sets for each of the projects above are provided in the wiki links.  The exception is the KinTrans data set. To obtain this data set you must first contact [linedanceAI](https://www.linedanceai.com/) to gain permission.
+Experiments are written in Matlab code, and run on Matlab version R2020b. Effort was taken to ensure the correctness of the code. However, due to limited time constraints, less work was done on ensuring modular code or optimally fast code using various Matlab 'tricks'.
+
+The specific Matlab version and required toolboxes are as follows:
+
+MATLAB                                                Version 9.9         (R2020b)
+Simulink                                              Version 10.2        (R2020b)
+Deep Learning Toolbox                                 Version 14.1        (R2020b)
+MATLAB Coder                                          Version 5.1         (R2020b)
+MATLAB Compiler                                       Version 8.1         (R2020b)
+MATLAB Compiler SDK                                   Version 6.9         (R2020b)
+Parallel Computing Toolbox                            Version 7.3         (R2020b)
+Signal Processing Toolbox                             Version 8.5         (R2020b)
+Statistics and Machine Learning Toolbox               Version 12.0        (R2020b)
+Symbolic Math Toolbox                                 Version 8.6         (R2020b)
+
+
+
+
