@@ -122,7 +122,11 @@ The script files below run our various query latency experiments on the KinTrans
 
 ## Classifier Interpretability on NN-s
 
+A NN-s heatmap similar to the one in the paper can be generated.  First run the classification accuracy experiment.  `Then run NNHeatMap.m`.
+
 ## Classifier Interpretability on DM-m
+
+A DM-m heatmap similar to the one in the paper can be generated.  First run the classification accuracy experiment.  `Then run TrainMatHeatMap.m`.
 
 ## Feature template speedup
 
