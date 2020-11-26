@@ -47,7 +47,7 @@ All `*.mat` data files generated above should be placed in the "MatlabData" fold
 
 ## Data set statistics
 
-Information on a data set can be obtained by running `CompMoveDataStats.m`. Ensure that the data has been loaded prior to running this, i.e. load in the `CompMoveData` cell variable (You can see which data files are loaded by looking at `LoadModelDataset.m`).
+Information on a data set can be obtained by running `CompMoveDataStats.m`. Ensure that the data has been loaded prior to running this, i.e. load in the `CompMoveData` cell variable (You can see which data files are loaded for each of the experiments by looking at `LoadModelDataset.m`).
 
 ## Confusion Matrix
 
