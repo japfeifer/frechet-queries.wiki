@@ -67,7 +67,7 @@ Simple animation graphs are provided to help visualize a given sequence. The dat
 ### KinTrans
 
 * `KinTransAnimation.m` - animation for a single sequence. You can set the `seqID` variable.
-* `KinTransAnimation3.m` - animation for an accuracy experiment. You can set the `queryResultID` variable.
+* `KinTransAnimation3.m` - animation for an accuracy experiment. Shows the query sequence, predicted sequence, and true sequence. You can set the `queryResultID` variable.
 * `KinTransAnimationFigure.m` - animation used for a figure in the paper. You can set the `seqID` variable, and also change the `seq` variable to the frames you want to visualize.
 
 ### LM
