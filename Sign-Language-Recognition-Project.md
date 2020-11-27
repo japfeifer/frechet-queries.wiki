@@ -137,6 +137,10 @@ The script files below run our various template speedup experiments on the KinTr
 
 ## DM query time scalability
 
+The script files below run our various feature column reduction experiments on the KinTrans data set.
+
+https://github.com/japfeifer/frechet-queries/blob/master/Images/reduce_feature_columns.png
+
 ## Sign language hip movement
 
 
