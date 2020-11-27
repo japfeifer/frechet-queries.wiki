@@ -131,6 +131,10 @@ A DM-m heatmap similar to the one in the paper can be generated.  First run the 
 
 ## Feature template speedup
 
+The script files below run our various template speedup experiments on the KinTrans data set.
+
+![](https://github.com/japfeifer/frechet-queries/blob/master/Images/template_speedup.png)
+
 ## DM query time scalability
 
 ## Sign language hip movement
