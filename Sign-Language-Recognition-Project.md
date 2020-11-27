@@ -143,5 +143,6 @@ The script files below run our various feature column reduction experiments on t
 
 ## Sign language hip movement
 
+The NN-s hip-only classification accuracy experiment is run with script `ProcessHMKinTrans_20pct_NN_DTW_hip_sing.m`, and the DM-m with script `ProcessHMKinTrans_20pct_SD_DTW_hip_sing.m`.
 
 
