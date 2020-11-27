@@ -1,6 +1,6 @@
 The following wiki pages contain detailed information on each of the projects:
 1) [Trajectory Proximity Queries](https://github.com/japfeifer/frechet-queries/wiki/Trajectory-Proximity-Queries)
-2) [Sign Language Recognition](https://github.com/japfeifer/frechet-queries/wiki/Sign-Language-Recognition)
+2) [Sign Language Recognition](https://github.com/japfeifer/frechet-queries/wiki/Sign-Language-Recognition-Project)
 3) [Sub-trajectory Proximity Queries](https://github.com/japfeifer/frechet-queries/wiki/Sub-trajectory-Proximity-Queries)
 
 All data sets (original source and Matlab imported versions) are stored on cloudstor which securely stores, shares and synchronizes files. Links to the data sets for each of the projects above are provided in the wiki pages.  The exception is the KinTrans data set. To obtain this data set you must first contact [linedanceAI](https://www.linedanceai.com/) to obtain permission.
