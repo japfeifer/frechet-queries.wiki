@@ -3,9 +3,9 @@ The following wiki pages contain detailed information on each of the projects:
 2) [Sign Language Recognition](https://github.com/japfeifer/frechet-queries/wiki/Sign-Language-Recognition-Project)
 3) [Sub-trajectory Proximity Queries](https://github.com/japfeifer/frechet-queries/wiki/Sub-trajectory-Proximity-Queries)
 
-All data sets (original source and Matlab imported versions) are stored on cloudstor which securely stores, shares and synchronizes files. Links to the data sets for each of the projects above are provided in the wiki pages.  The exception is the KinTrans data set. To obtain this data set you must first contact [linedanceAI](https://www.linedanceai.com/) to obtain permission.
+All data sets (original source and Matlab imported versions) are stored on the cloud. The data sets for each of the projects can be accessed from their respective links above.  The exception is the KinTrans data set for the Sign Language Recognition project. To obtain this data set you must first contact [linedanceAI](https://www.linedanceai.com/) to obtain permission, and once permissions is granted then I can release the KinTrans Matlab data set to you.
 
-Experiments are written in Matlab code, and run on Matlab version R2020b. Effort was taken to ensure the correctness of the code. However, due to limited time constraints, less work was done on ensuring modular code or optimally fast code using various Matlab 'tricks'.
+Experiments are written in Matlab code, and run on Matlab version R2020b. Effort was taken to ensure the correctness of the code. However, due to limited time constraints, less work was done on ensuring modular code or engineered fast code.
 
 The specific Matlab version and required toolboxes are as follows:
 
