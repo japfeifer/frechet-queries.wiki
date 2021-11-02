@@ -2,14 +2,9 @@ This page contains details on our Trajectory Proximity search work.  Our paper c
 
 **Data Sets**
 
-A large number of real and synthetic datasets were used to test our contribution.  There are 16 real-world and over 20 synthetic datasets.  For real data sets, we downloaded source files, and then imported them into a standard Matlab format.  To run our experiments, you only need the Matlab data files.  Click here to access the Matlab data files.  If you are interested in obtaining the source files, and want to see how we imported them into Matlab, click here.
+A large number of real and synthetic datasets were used to test our contribution.  There are 16 real-world and over 20 synthetic datasets.  For real data sets, we downloaded source files, and then imported them into a standard Matlab format.  To run our experiments, you only need the Matlab data files.  Click here to access the Matlab data files.  If you are interested in obtaining the source files, and want to see how we imported them into Matlab, click [here](https://github.com/japfeifer/frechet-queries/wiki/Source-Trajectory-Data-Sets).
 
 
-Run the following Matlab script files 
-
-Instead, click [here](https://cloudstor.aarnet.edu.au/plus/s/59vbMCOUMOhrO2t) to download the source trajectory datasets.
-
-And, click [here](https://cloudstor.aarnet.edu.au/plus/s/nWurva8N7I1TPjC) to download the Matlab experiment datasets.
 
 **Experiments**
 
