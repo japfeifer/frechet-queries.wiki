@@ -12,5 +12,6 @@ Instead, click [here](https://cloudstor.aarnet.edu.au/plus/s/59vbMCOUMOhrO2t) to
 And, click [here](https://cloudstor.aarnet.edu.au/plus/s/nWurva8N7I1TPjC) to download the Matlab experiment datasets.
 
 **Experiments**
-Experiments are run by executing Process* script files.
+
+Experiments are run by executing `Process*.m` script files.
 
