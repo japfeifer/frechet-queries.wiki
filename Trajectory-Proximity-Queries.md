@@ -9,13 +9,23 @@ A large number of real and synthetic datasets were used to test our contribution
 Experiments are run by executing `Process*.m` script files.  In the code, CCT1 = Relaxed CCT, CCT2 = Approximate CCT, and CCT3 = Exact CCT.
 
 CCT Construction Experiments:
-* ProcessConstCCT1Real.m
-* ProcessConstCCT1RealTaxi.m
-* ProcessConstCCT1Syn.m
-* ProcessConstCCT1SynOneMillion.m
-* ProcessConstCCT1SynTenMillion.m
-* ProcessConstCCT2Real.m
-* ProcessConstCCT2Syn.m
-* ProcessConstCCT2SynTenMillion.m
-* ProcessConstCCT3Real.m
-* ProcessConstCCT3Synthetic.m
+* `ProcessConstCCT1Real.m`
+* `ProcessConstCCT1RealTaxi.m`
+* `ProcessConstCCT1Syn.m`
+* `ProcessConstCCT1SynOneMillion.m`
+* `ProcessConstCCT1SynTenMillion.m`
+* `ProcessConstCCT2Real.m`
+* `ProcessConstCCT2Syn.m`
+* `ProcessConstCCT2SynTenMillion.m`
+* `ProcessConstCCT3Real.m`
+* `ProcessConstCCT3Synthetic.m`
+* `ProcessConstMtreeReal.m`
+
+Insert Experiments:
+
+NN Query Experiments:
+
+kNN Query Experiments:
+
+Range Query Experiments:
+
