@@ -2,7 +2,11 @@ This page contains details on our Trajectory Proximity search work.  Our paper c
 
 **Data Sets**
 
-A large number of real and synthetic datasets were used to test our contribution.  There are 16 real-world and over 20 synthetic datasets.  For real data sets, we downloaded source files, and then imported them into a standard Matlab format.  To run our experiments, you only need the Matlab data files.  Click here to access the Matlab data files.  If you are interested in obtaining the source files, and want to see how we imported them into Matlab, click [here](https://github.com/japfeifer/frechet-queries/wiki/Source-Trajectory-Data-Sets).
+A large number of real and synthetic datasets were used to test our contribution.  There are 16 real-world and over 20 synthetic datasets.  For real data sets, we downloaded source files, and then imported them into a standard Matlab format.  
+
+To run our experiments, you only need the Matlab data files.  For the Relaxed CCT Matlab data files, click [here](https://cloudstor.aarnet.edu.au/plus/s/gknWFpfy70SGO6a), [here](https://cloudstor.aarnet.edu.au/plus/s/oY5wPQ9ZeUeuFeA), and [here](https://cloudstor.aarnet.edu.au/plus/s/c8PYGEs3JLYLCwu).  For the Approximate CCT Matlab data files, click [here](https://cloudstor.aarnet.edu.au/plus/s/o9OKcSkN7yKItYw), [here](https://cloudstor.aarnet.edu.au/plus/s/vB1Ic16vy1Ktvjp), and [here](https://cloudstor.aarnet.edu.au/plus/s/6LiRQr7THqx6vH9).  For the Exact CCT Matlab data files, click [here](https://cloudstor.aarnet.edu.au/plus/s/okc6LXamSEM5Rpk), and [here](https://cloudstor.aarnet.edu.au/plus/s/KAKxlwSFb1OhkZX).
+
+If you are interested in obtaining the source files, and want to see how we imported them into Matlab, click [here](https://github.com/japfeifer/frechet-queries/wiki/Source-Trajectory-Data-Sets).
 
 **Experiments**
 
