@@ -54,5 +54,6 @@ New Proposed Algorithm 3 Experiments:
 * `ProcessHSTQueryAlgo3TwoApprox.m`
 
 |P|=500 Query Experiments:
-* `ProcessHSTQueryBase3_P500.m`
+* `ProcessHSTQueryMeth3_P500.m`
+
 
