@@ -28,7 +28,7 @@ All `*.mat` data files generated above should be placed in the "MatlabData" fold
 
 # Experiments
 
-Instructions below show how to run experiments in the paper, as well as other tools. Experiments are run on Matlab (click [here](https://github.com/japfeifer/frechet-queries/wiki) for version details).
+Instructions below show how to run experiments in the paper, as well as other tools.
 
 ## Data set statistics
 
