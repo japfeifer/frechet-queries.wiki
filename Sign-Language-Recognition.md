@@ -1,27 +1,9 @@
-# Paper
-
-The associated paper for this project can be found [here](https://github.com/japfeifer/frechet-queries/blob/master/Images/Main%20Paper%20-%20SL%20Recog%20From%20Traj%20Data.pdf). Note that this paper is currently in the peer-review process and has not yet been published. Below is a short description of the problem space and contribution, and then the rest of this page describes details on how to download data sets and run experiments.
-
-## Problem Statement
-Recent advances in tracking sensors and pose estimation software enable smart systems to use trajectories of skeleton joint locations for supervised learning.
-We study the problem of accurately recognizing human sign language words, which is key to narrowing the communication gap between hard and non-hard of hearing people.
-We focus on data sets that consist of extracted, single word labeled inputs along with the sequences of skeletal joint locations of the actors.
-Our goals are to attain high classification accuracy with acceptable learning and query latency on diverse data sources, requiring little to no parameter tuning. 
-We are particularly interested in simple, effective methods that can run on standard non-GPU desktop hardware.
-
-## Main Claim
-Our main contribution is a novel method that _automatically mines_ a set of maximal discriminating sub-skeleton features
-using a stepwise inclusion algorithm and time-invariant geometric trajectory distance measures (e.g. Fréchet or Dynamic Time Warp distances).
-
-Specifically, we: (i) provide a mining method that discovers those absolute and relative joint movement aspects in the data sets that best separate classes, (ii) describe simple Nearest Neighbor and Boosted Classification methods that are more interpretable and easier to visualize compared to other contributions, (iii) show that our approach generalises to the human action recognition problem, (iv) introduce a new KinTrans American Sign Language data set obtained from linedanceAI, and (v) experimentally demonstrate that we achieve similar or better accuracy results compared to other methods, especially on _very small_ training sets.
-To the best of our knowledge, we are the first to apply spatio-temporal trajectory similarity measures as feature predictors for sign language and human action movement classification problems.
-
 # Data Sets
 
 Experiments are run on five diverse data sets.
 Experiment data sets consist of original source files and processed files in Matlab file format. You can just download the Matlab data files to run the experiments, or if you chose to, you can generate the Matlab data files by downloading the original source files and then running Matlab code that loads in the data sets and processes them into a Matlab file format.
 
-To obtain the American sign language **KinTrans** data set, you must first contact and obtain permission from [linedanceAI](https://www.linedanceai.com/).  Once permission has been granted please contact me at johnapfeifer@yahoo.com and I will provide the original XML source data files and Matlab data files.
+To obtain the American sign language **KinTrans** data set, you must first contact and obtain permission from [linedanceAI](https://www.linedanceai.com/).  Once permission has been granted please contact me at johnapfeifer@yahoo.com and I will provide the KinTrans Matlab data files.
 
 The other four data set original source files can be downloaded below (files should be places in the "SourceData" folder):
 * American sign language data set [LM](https://cloudstor.aarnet.edu.au/plus/s/0U0Cl6T2Q7CK7oo) (click [here](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0228869) for associated paper)
