@@ -6,7 +6,7 @@ A large number of real and synthetic datasets were used to test our contribution
 
 **Experiments**
 
-Experiments are run by executing `Process*.m` script files.  In the code, CCT1 = Relaxed CCT, CCT2 = Approximate CCT, and CCT3 = Exact CCT.
+Experiments are run by executing `Process*.m` script files, which are located in the `Process` folder.  In the code, CCT1 = Relaxed CCT, CCT2 = Approximate CCT, and CCT3 = Exact CCT.
 
 CCT Construction Experiments:
 * `ProcessConstCCT1Real.m`
@@ -22,10 +22,72 @@ CCT Construction Experiments:
 * `ProcessConstMtreeReal.m`
 
 Insert Experiments:
+* `ProcessInsertExactCompNoWeightReal.m`
+* `ProcessInsertExactGreedyDepthReal.m`
+* `ProcessInsertExactParentNodeOverlapReal.m`
+* `ProcessInsertExactReal.m`
+* `ProcessInsertExactSyn.m`
+* `ProcessInsertExactTrajOverlapReal.m`
+* `ProcessInsertImplicitCompNoWeightReal.m`
+* `ProcessInsertImplicitGreedyDepthReal.m`
+* `ProcessInsertImplicitParentNodeOverlapReal.m`
+* `ProcessInsertImplicitReal.m`
+* `ProcessInsertImplicitSyn.m`
+* `ProcessInsertImplicitTrajOverlapReal.m`
+* `ProcessInsertStandardReal.m`
+* `ProcessInsertStandardSyn.m`
 
 NN Query Experiments:
+* `ProcessNNCCTvsNaiveReal.m`
+* `ProcessNNCCTvsNaiveSyn.m`
+* `ProcessNNeAddReal.m`
+* `ProcessNNeMultReal.m`
+* `ProcessNNeMultSyn.m`
+* `ProcessNNExactApproxRadiiReal.m`
+* `ProcessNNExactApproxRadiiSyn.m`
+* `ProcessNNExactCountDistReal.m`
+* `ProcessNNExactCountDistSyn.m`
+* `ProcessNNExactCrossQueryReal.m`
+* `ProcessNNExactReal.m`
+* `ProcessNNExactRealBruteForce.m`
+* `ProcessNNExactRealCCT3.m`
+* `ProcessNNExactRealLessBnd.m`
+* `ProcessNNExactRealMtree.m`
+* `ProcessNNExactSyn.m`
+* `ProcessNNExactSynBruteForce.m`
+* `ProcessNNExactSynCCT3.m`
+* `ProcessNNImplicitReal.m`
+* `ProcessNNImplicitSyn.m`
+* `ProcessNNReachReal.m`
+* `ProcessNNReachSyn.m`
+* `ProcessNNTaxiScale.m`
+* `ProcessNNVaryeAddReal.m`
+* `ProcessNNVaryeMultReal.m`
 
 kNN Query Experiments:
+* `ProcesskNNeAddReal.m`
+* `ProcesskNNeMultReal.m`
+* `ProcesskNNeMultSyn.m`
+* `ProcesskNNExactReal.m`
+* `ProcesskNNExactRealCCT3.m`
+* `ProcesskNNExactRealMtree.m`
+* `ProcesskNNExactRealMtreeBring.m`
+* `ProcesskNNExactSyn.m`
+* `ProcesskNNExactSynCCT3.m`
+* `ProcesskNNImplicitReal.m`
+* `ProcesskNNImplicitSyn.m`
+* `ProcesskNNk1ExactReal.m`
+* `ProcesskNNk1ExactSyn.m`
+* `ProcesskNNVaryk.m`
 
 Range Query Experiments:
+* `ProcessRNNCCTvsBringReal.m`
+* `ProcessRNNCCTvsBringSyn.m`
+* `ProcessRNNeAddReal.m`
+* `ProcessRNNeMultReal.m`
+* `ProcessRNNExactReal.m`
+* `ProcessRNNExactRealBringLessBnd.m`
+* `ProcessRNNExactRealCCT3.m`
+* `ProcessRNNImplicitReal.m`
+* `ProcessRNNVaryTau.m`
 
