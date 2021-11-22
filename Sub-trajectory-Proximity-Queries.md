@@ -2,7 +2,7 @@ This page contains details on our Sub-trajectory Proximity search work.  Our pap
 
 **Data Sets**
 
-Real and synthetic datasets were used to test our contribution.  For real data sets, we pre-processed them into different input trajectory P sizes, from |P|=500 up to |P|=1,000,000.  To run our HST construction and Query experiments, you only need the Matlab data files with the pre-processed input trajectories P.  Click here to download the Matlab HST data files, and here to download the Matlab CCT files for the Baseline 3 experiments.
+Real and synthetic datasets were used to test our contribution.  For real data sets, we pre-processed them into different input trajectory P sizes, from |P|=500 up to |P|=1,000,000.  To run our HST construction and Query experiments, you only need the Matlab data files with the pre-processed input trajectories P.  Click [here](https://cloudstor.aarnet.edu.au/plus/s/xPWqSdy539VYUY8) to download the Matlab HST data files, and [here](https://cloudstor.aarnet.edu.au/plus/s/i70PcSwxiy4Wkan) to download the Matlab CCT files for the Baseline 3 experiments.
 
 **Experiments**
 
