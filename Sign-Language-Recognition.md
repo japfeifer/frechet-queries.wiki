@@ -1,4 +1,4 @@
-This work is published in the DASFAA2022 Conference and can be accessed [here](https://books.google.ca/books?hl=en&lr=&id=4XtsEAAAQBAJ&oi=fnd&pg=PR5&dq=dasfaa2022&ots=GfE_8zrO8w&sig=6bokupPqdMQUBPl2DBSu2QTUBE4&redir_esc=y#v=onepage&q=dasfaa2022&f=false), and an extended arXiv version can be accessed [here](https://arxiv.org/abs/2202.01390). 
+This page contains details on our Sign Language Recognition work. This work is published in the DASFAA2022 Conference and can be accessed [here](https://books.google.ca/books?hl=en&lr=&id=4XtsEAAAQBAJ&oi=fnd&pg=PR5&dq=dasfaa2022&ots=GfE_8zrO8w&sig=6bokupPqdMQUBPl2DBSu2QTUBE4&redir_esc=y#v=onepage&q=dasfaa2022&f=false), and an extended arXiv version can be accessed [here](https://arxiv.org/abs/2202.01390). 
 
 # Data Sets
 
