@@ -1,4 +1,4 @@
-This page contains details on our Trajectory Proximity search work.  Our paper can be accessed [here](https://dl.acm.org/doi/abs/10.1145/3460121?casa_token=dIzPBUElUggAAAAA:yGGjDAv2aPBDTeiNuUIJ2eBOZXyukg5KB_HtGsSJpDdcuiKgPba0gIiwNwMoeE7knrOQUfDrbbE6). 
+This page contains details on our Trajectory Proximity search work.  This work is published in the Journal ACM Transactions on Spatial Algorithms and Systems and can be accessed [here](https://dl.acm.org/doi/abs/10.1145/3460121?casa_token=dIzPBUElUggAAAAA:yGGjDAv2aPBDTeiNuUIJ2eBOZXyukg5KB_HtGsSJpDdcuiKgPba0gIiwNwMoeE7knrOQUfDrbbE6). 
 
 **Data Sets**
 
