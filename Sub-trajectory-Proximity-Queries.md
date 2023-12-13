@@ -1,4 +1,4 @@
-This page contains details on our Sub-trajectory Proximity search work.  Our work is published in the [SIGSPATIAL21](https://sigspatial2021.sigspatial.org/accepted-papers/) conference and can be accessed [here](https://dl.acm.org/doi/abs/10.1145/3474717.3484264?casa_token=SSiIbrXOL5QAAAAA:OqKB_OrX0dvAdAsas1VKH8gin7uvEMOvfxo30854fJ-eg7Gw5zIYZOwKek0YTimF4A9LnPinYaNy9g), as well as in the Journal ACM Transactions on Spatial Algorithms and Systems (the publication will be available soon). 
+This page contains details on our Sub-trajectory Proximity search work.  Our work is published in the [SIGSPATIAL21](https://sigspatial2021.sigspatial.org/accepted-papers/) conference and can be accessed [here](https://dl.acm.org/doi/abs/10.1145/3474717.3484264?casa_token=SSiIbrXOL5QAAAAA:OqKB_OrX0dvAdAsas1VKH8gin7uvEMOvfxo30854fJ-eg7Gw5zIYZOwKek0YTimF4A9LnPinYaNy9g), as well as in the Journal ACM Transactions on Spatial Algorithms and Systems and can be accessed [here](https://dl.acm.org/doi/10.1145/3587426). 
 
 **Data Sets**
 
